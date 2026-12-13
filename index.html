@@ -319,10 +319,10 @@
     <section class="card">
         <div class="card-head">
             <h2>XR Animator (fork)</h2>
-            <span class="ver">v0.37.0</span>
+            <span class="ver">v1.0.0</span>
         </div>
         <p>
-            A fork of ButzYung's XR Animator. Honestly the bubble UI was driving me crazy and I couldn't find what I wanted. I had claude convert everything over to a more typical UI with modals. I was also frustrated at needing to set up stuff every single time, so this makes it so I can just launch it and not worry. That being said I still think more UI overhaul could be done as there are WAY too many options and it's way too hard to figure out what you want to do. It's really confusing that certain position options only work with certain modes. I might eventually put in the hard work of redoing more UX but for now it works well enough for my needs.
+            A fork of ButzYung's XR Animator. Honestly the bubble UI was driving me crazy and I couldn't find what I wanted. I ended up doing a huge overhaul which I think is a lot easier to navigate and understand. Here's some of the things that I've added
         </p>
         <ul>
             <li>
@@ -338,11 +338,17 @@
                 The wallpaper background is off by default.
             </li>
             <li>
-                If using the webrequests stream deck plugin you can send stuff via <pre>ws://127.0.0.1:13939</pre> like so <pre>{"app":"XRAnimator","action":"switch_motion","data":3}</pre> 3 is the 4th pose.
+                Websocket commands so you can turn toggle stuff from a streamdeck
+            </li>
+            <li>
+                Different height offsets for full body versus upper body mode
+            </li>
+            <li>
+                Complete overhaul of the menus to be organized more clearly
             </li>
         </ul>
         <div class="downloads">
-            <a class="dl" href="https://github.com/swolekat/secret-releases/releases/download/v0.0.9/XR-Animator-Setup-0.37.0.exe" download>
+            <a class="dl" href="https://github.com/swolekat/secret-releases/releases/download/v0.0.10/XR-Animator-Setup-1.0.0.exe" download>
                 <span class="dl-label"><span class="arrow">&darr;</span> Windows</span>
                 <span class="dl-meta">Installer &middot; .exe &middot; 524 MB</span>
             </a>
